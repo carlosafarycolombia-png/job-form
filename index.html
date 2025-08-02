@@ -18,45 +18,50 @@
         <div class="card shadow-sm">
           <div class="card-body p-4">
             <h4 class="mb-3">Formulario de Aplicación</h4>
-            <form>
+            <form 
+              method="POST" 
+              action="https://webhook.site/acafeaa5-deee-408c-a33c-a4606d3572d9" 
+              enctype="multipart/form-data"
+            >
               <div class="mb-3">
                 <label class="form-label">Nombre completo</label>
-                <input type="text" class="form-control" placeholder="Carlos Hernández">
+                <input type="text" name="full_name" class="form-control" placeholder="Carlos Hernández" required>
               </div>
 
               <div class="mb-3">
                 <label class="form-label">Correo electrónico</label>
-                <input type="email" class="form-control" placeholder="carlos@example.com">
+                <input type="email" name="email" class="form-control" placeholder="carlos@example.com" required>
               </div>
 
               <div class="mb-3">
                 <label class="form-label">Teléfono</label>
-                <input type="tel" class="form-control" placeholder="+57 301 555 9999">
+                <input type="tel" name="phone" class="form-control" placeholder="+57 301 555 9999" required>
               </div>
 
               <div class="mb-3">
                 <label class="form-label">LinkedIn o portafolio</label>
-                <input type="url" class="form-control" placeholder="https://linkedin.com/in/carlos">
+                <input type="url" name="portfolio" class="form-control" placeholder="https://linkedin.com/in/carlos" required>
               </div>
 
               <div class="mb-3">
                 <label class="form-label">Área de especialidad</label>
-                <select class="form-select">
-                  <option>Automatización QA</option>
-                  <option>Desarrollo Web</option>
-                  <option>Data Science</option>
-                  <option>DevOps / Infraestructura</option>
+                <select name="area" class="form-select" required>
+                  <option value="">Selecciona una opción</option>
+                  <option value="Automatización QA">Automatización QA</option>
+                  <option value="Desarrollo Web">Desarrollo Web</option>
+                  <option value="Data Science">Data Science</option>
+                  <option value="DevOps / Infraestructura">DevOps / Infraestructura</option>
                 </select>
               </div>
 
               <div class="mb-3">
                 <label class="form-label">CV / Hoja de vida (PDF)</label>
-                <input type="file" class="form-control" accept=".pdf">
+                <input type="file" name="resume" class="form-control" accept=".pdf" required>
               </div>
 
               <div class="mb-3">
                 <label class="form-label">Carta de presentación (opcional)</label>
-                <textarea class="form-control" rows="4" placeholder="Cuéntanos por qué eres ideal para este cargo..."></textarea>
+                <textarea name="cover_letter" class="form-control" rows="4" placeholder="Cuéntanos por qué eres ideal para este cargo..."></textarea>
               </div>
 
               <button type="submit" class="btn btn-primary w-100">Aplicar ahora</button>
